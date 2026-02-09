@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+/* Footer de escritorio */
+.footer {
+  width: 100%;
+  background: #00896b; /* Verde principal */
+  color: #ffffff;
+  margin-top: auto;
+  font-family: 'Lemon Milk', sans-serif;
+  font-size: 0.875rem; /* más pequeño */
+  line-height: 1.4;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: color 0.3s ease;
+  font-size: 0.875rem;
+}
+
+.footer a:hover {
+  color: #f28a26; /* Naranja secundario */
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.linkList li {
+  margin-bottom: 0.4rem;
+}
+
+.socialIcons a {
+  display: inline-block;
+  margin-right: 8px;
+  font-size: 1rem; /* reducido */
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #f28a26;
+}
+
+.blogPost {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #ffffff;
+  font-size: 0.8rem;
+}
+
+.blogPost img {
+  border-radius: 5px;
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+}
+
+.bottomBar {
+  width: 100%;
+  background-color: #006954;
+  font-size: 0.8rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.3rem;
+}
+
+.legalLinks a {
+  font-size: 0.8rem;
+  color: #ffffff;
+}
+
+.legalLinks a:hover {
+  color: #f28a26;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Lemon Milk', sans-serif;
+}
+
+/* Control de visibilidad */
+.footerDesktop {
+  display: block;
+}
+
+.footerMobile {
+  display: none;
+}
+
+/* Footer móvil */
+@media (max-width: 768px) {
+  .footerDesktop {
+    display: none;
+  }
+
+  .footerMobile {
+    display: block;
+  }
+
+  .mobileNav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 137, 107, 0.95);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0.6rem 0;
+    z-index: 1000;
+  }
+
+  .mobileNav a {
+    color: #ffffff;
+    font-size: 1.4rem;
+    transition: color 0.3s ease;
+  }
+
+  .mobileNav a:hover {
+    color: #f28a26;
+  }
+}

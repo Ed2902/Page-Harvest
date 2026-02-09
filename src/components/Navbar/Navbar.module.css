@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+.active {
+  color: #f28a26 !important;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: rgba(255, 255, 255, 0);
+
+  /* ✅ clave: que el gesto vertical pase */
+  touch-action: pan-y;
+}
+
+.logoBox {
+  flex: 1;
+}
+
+.logo {
+  height: 150px;
+  width: auto;
+  transition: height 0.3s ease;
+}
+
+.menuBox {
+  background: rgba(0, 137, 107, 0.9);
+  border-radius: 15px;
+  padding: 0.5rem 1.5rem;
+  transition: background-color 0.3s ease;
+  z-index: 1001;
+  display: flex;
+  justify-content: center;
+
+  /* ✅ permite scroll vertical aunque haya taps */
+  touch-action: pan-y;
+}
+
+.menuScrolled {
+  background: rgba(0, 137, 107, 0.6);
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.link {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-family: 'Lemon Milk', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  /* ✅ asegura que links sí sean clickeables */
+  pointer-events: auto;
+
+  /* ✅ y que no bloqueen el pan vertical */
+  touch-action: pan-y;
+}
+
+.link:hover {
+  color: #f28a26;
+}
+
+.icon {
+  display: none;
+}
+
+/* === Responsive: móviles === */
+@media (max-width: 768px) {
+  /* ✅ IMPORTANTÍSIMO:
+     El header fijo arriba suele bloquear el scroll porque está encima del contenido.
+     En móvil lo hacemos “transparente al touch” y dejamos solo el menú abajo interactivo.
+  */
+  .header {
+    pointer-events: none; /* 👈 deja pasar el scroll */
+  }
+
+  /* pero el logo puede seguir recibiendo click si quieres */
+  .logoBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: auto; /* 👈 logo sí recibe touch */
+  }
+
+  .logoBox a,
+  .logoBox img {
+    pointer-events: auto; /* 👈 permite tap en el logo */
+  }
+
+  .menuBox {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    border-radius: 0;
+    padding: 1rem 1rem;
+    background: rgba(0, 137, 107, 0.95);
+    z-index: 1100;
+
+    /* ✅ el menú abajo NO debe bloquear scroll vertical */
+    touch-action: pan-y;
+
+    /* ✅ el menú sí debe ser tocable */
+    pointer-events: auto;
+  }
+
+  .menu {
+    justify-content: space-around;
+    gap: 2rem;
+  }
+
+  .link {
+    font-size: 0.85rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+  }
+
+  .icon {
+    display: block;
+    font-size: 1.5rem;
+  }
+
+  .text {
+    display: none;
+  }
+
+  .logo {
+    height: 90px;
+    width: auto;
+    transition: height 0.3s ease;
+  }
+}

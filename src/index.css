@@ -1,0 +1,72 @@
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Lemon Milk', sans-serif;
+  background-color: #ffffff;
+
+  /* ✅ evita bloqueos raros */
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  /* ✅ iOS */
+  -webkit-overflow-scrolling: touch;
+
+  /* ✅ evita rebote horizontal */
+  overscroll-behavior-x: none;
+  overscroll-behavior-y: auto;
+}
+
+/* Estilo general del botón flotante */
+.floating-whatsapp-button {
+  background-color: #00896b !important;
+}
+
+/* Panel de chat */
+.floating-whatsapp-chatbox {
+  background-color: #ffffff !important;
+  font-family: 'Lemon Milk', sans-serif !important;
+}
+
+/* Header del chat */
+.floating-whatsapp-chatbox-header {
+  background-color: #00896b !important;
+  color: #ffffff !important;
+  font-family: 'Lemon Milk', sans-serif !important;
+}
+
+/* Botón enviar mensaje */
+.floating-whatsapp-send {
+  background-color: #f28a26 !important;
+  color: #ffffff !important;
+}
+
+/* Input del mensaje */
+.floating-whatsapp-input {
+  border: 1px solid #00896b !important;
+}
+
+/* Notificaciones */
+.floating-whatsapp-notification {
+  background-color: #f28a26 !important;
+  color: #ffffff !important;
+}
+
+/* Subimos un poco el botón en pantallas pequeñas */
+@media screen and (max-width: 768px) {
+  .floating-whatsapp-button {
+    bottom: 80px !important;
+  }
+}
+
+/* Para pantallas grandes, si quieres mantener una posición base */
+@media screen and (min-width: 769px) {
+  .floating-whatsapp-button {
+    bottom: 30px !important;
+  }
+}

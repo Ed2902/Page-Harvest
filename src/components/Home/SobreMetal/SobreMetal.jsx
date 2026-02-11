@@ -17,7 +17,7 @@ const SobreMetal = () => {
           rápidos, trato directo y
           <span className={styles.textoClaro}> pagos inmediatos.</span>
         </p>
-        <a href='#cotizar' className={styles.badge}>
+        <a href='/Contactanos' className={styles.badge}>
           Especialistas en compra directa
         </a>
       </div>

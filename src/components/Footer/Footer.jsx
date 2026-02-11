@@ -30,28 +30,21 @@ const Footer = () => {
                 </p>
                 <div className={styles.socialIcons}>
                   <a
-                    href='https://facebook.com'
+                    href='https://www.facebook.com/Fastwaysas'
                     target='_blank'
                     rel='noopener noreferrer'
                   >
                     <FaFacebookF />
                   </a>
                   <a
-                    href='https://twitter.com'
-                    target='_blank'
-                    rel='noopener noreferrer'
-                  >
-                    <FaTwitter />
-                  </a>
-                  <a
-                    href='https://instagram.com'
+                    href='https://www.instagram.com/fastwaybic'
                     target='_blank'
                     rel='noopener noreferrer'
                   >
                     <FaInstagram />
                   </a>
                   <a
-                    href='https://linkedin.com'
+                    href='https://co.linkedin.com/company/fastway-sas'
                     target='_blank'
                     rel='noopener noreferrer'
                   >
